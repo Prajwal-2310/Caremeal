@@ -1,0 +1,8 @@
+/* CareMeal application global utility styles */
+.caremeal-gradient-bg {
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 60%, #42a5f5 100%);
+}
+
+.caremeal-soft-gradient {
+  background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+}
